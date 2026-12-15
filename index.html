@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Альбомы и их авторы</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Альбомы и их авторы</h1>
+        <div class="controls">
+            <label for="albumSelect">Выберите альбом:</label>
+            <select id="albumSelect" disabled>
+                <option value="">Загрузка...</option>
+            </select>
+        </div>
+        <p id="summary">Загрузка...</p>
+        <div id="authorCard" class="card" hidden>
+        <h2>Автор альбома</h2>
+        <p><b>Имя:</b> <span id="authorName"></span></p>
+        <p><b>Username:</b> <span id="authorUsername"></span></p>
+        <p><b>Email:</b> <span id="authorEmail"></span></p>
+        </div>
+        <h2 id="photosHeading" hidden>Фотографии альбома</h2>
+        <div id="photosGrid"></div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

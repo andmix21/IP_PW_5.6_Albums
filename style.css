@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: #f8f9fa;
+  color: #1f2328;
+  margin: 0;
+  padding: 28px 20px;
+}
+
+.container {
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin: 0 0 20px;
+  font-size: 28px;
+}
+
+h2 {
+  margin: 0 0 14px;
+  font-size: 20px;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+select {
+  padding: 6px 10px;
+  font: inherit;
+  font-size: 14px;
+  background-color: #fff;
+  border: 1.5px solid #1f2328;
+  border-radius: 6px;
+  min-width: 320px;
+}
+
+#summary {
+  margin: 0 0 18px;
+  font-size: 13px;
+  color: #57606a;
+}
+
+.card {
+  background-color: #fff;
+  border: 1px solid #d0d7de;
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin-bottom: 28px;
+}
+
+.card p {
+  margin: 0 0 8px;
+  font-size: 14px;
+}
+
+.card p:last-child {
+  margin-bottom: 0;
+}
+
+#photosGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 14px;
+}
+
+.photo-card {
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+}
+
+.photo-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-title {
+  padding: 4px 10px;
+  font-size: 12px;
+  line-height: 1.35;
+  color: #24292f;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
