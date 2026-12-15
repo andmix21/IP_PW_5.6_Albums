@@ -9,4 +9,4 @@
 - **Задание 6.** Фотографии выводятся сеткой (CSS Grid). Подпись ограничена двумя строками (`-webkit-line-clamp` + `line-clamp`). Каждая миниатюра - это карточка-ссылка на `photo.url`, которая открывается в новой вкладке с `target="_blank"` и `rel="noopener noreferrer"`.
 - **Задание 7.** Счетчик фотографий: строка вида «Автор: Имя - N фотографий».
 
-**GitHub Pages:** https://andmix21.github.io/IP_PW_5.6_Albums/
+## GitHub Pages: https://andmix21.github.io/IP_PW_5.6_Albums/
